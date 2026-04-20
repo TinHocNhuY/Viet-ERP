@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-red: #DC1F26;
+  --brand-blue: #1B4D8A;
+  --brand-red-light: #FF4444;
+  --bg-primary: #0A0B0D;
+  --bg-secondary: #111214;
+  --bg-card: #161820;
+  --border-color: rgba(255, 255, 255, 0.07);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg-primary);
+  color: #E8E9EB;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(220, 31, 38, 0.3);
+  color: white;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: rgba(220, 31, 38, 0.4); border-radius: 2px; }
