@@ -27,6 +27,10 @@ export {
   getLabels,
 } from './i18n';
 
+// ─── Customer Brand Configs ─────────────────────────────────
+export { TINHOCY_BRAND } from './tinhocy.config';
+export { LIPHOCO_BRAND } from './liphoco.config';
+
 // ─── Convenience Helpers ────────────────────────────────────
 
 import { getBrand } from './config';

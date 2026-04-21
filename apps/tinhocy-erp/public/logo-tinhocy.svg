@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Dark blue ring -->
+  <circle cx="200" cy="185" r="130" fill="none" stroke="#1B4D8A" stroke-width="22"/>
+
+  <!-- Red outer flame shapes (3 red petals) -->
+  <!-- Top-right red petal -->
+  <path d="M200,55 C230,40 285,65 265,120 C250,160 215,170 200,185 C200,185 175,155 185,120 C192,90 200,55 200,55Z" fill="#DC1F26"/>
+  <!-- Right red petal -->
+  <path d="M265,120 C295,115 330,150 305,195 C290,225 255,235 240,255 C240,255 215,230 225,200 C235,175 265,120 265,120Z" fill="#DC1F26"/>
+  <!-- Left red petal (lighter offset) -->
+  <path d="M200,55 C175,45 130,75 150,125 C162,160 192,170 200,185 C200,185 185,155 195,125 C202,95 200,55 200,55Z" fill="#DC1F26" opacity="0.85"/>
+
+  <!-- Blue inner wing shapes -->
+  <!-- Inner left blue wing -->
+  <path d="M160,130 C148,115 140,150 155,175 C165,195 185,205 200,215 C200,215 180,190 175,168 C170,148 160,130 160,130Z" fill="#1B4D8A"/>
+  <!-- Inner center-right blue wing -->
+  <path d="M200,185 C185,170 165,185 170,210 C175,230 192,245 200,260 C200,260 210,240 208,220 C206,202 200,185 200,185Z" fill="#1B4D8A"/>
+  <!-- Right blue inner -->
+  <path d="M230,155 C248,145 255,175 242,198 C232,215 215,225 200,235 C200,235 205,215 215,200 C225,185 230,155 230,155Z" fill="#1B4D8A" opacity="0.9"/>
+
+  <!-- White highlight accent at top -->
+  <path d="M200,58 C205,55 215,62 210,78 C207,88 202,93 200,97 C198,93 194,87 193,78 C191,64 196,57 200,58Z" fill="white" opacity="0.35"/>
+
+  <!-- Text: TIN HỌC NHƯ Ý -->
+  <text x="200" y="370" font-family="'Arial Black', 'Be Vietnam Pro', sans-serif" font-weight="900" font-size="38" fill="#DC1F26" text-anchor="middle" letter-spacing="2">TIN HỌC NHƯ Ý</text>
+</svg>
